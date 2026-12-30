@@ -1,120 +1,110 @@
-<!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>drift — 支援中心 Support</title>
-<style>
-  :root {
-    --bg: #0e0d0b;
-    --surface: #1a1815;
-    --text: #e8e4dc;
-    --text-soft: #a8a29a;
-    --accent: #d4956a;
-    --line: #2a2723;
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", Roboto, sans-serif;
-    line-height: 1.75;
-    font-size: 17px;
-  }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; }
-  header { margin-bottom: 40px; border-bottom: 1px solid var(--line); padding-bottom: 28px; }
-  .logo {
-    font-family: Georgia, "Times New Roman", serif;
-    font-style: italic;
-    font-size: 34px;
-    letter-spacing: 0.5px;
-    color: var(--text);
-    margin: 0 0 6px;
-  }
-  .sub { color: var(--text-soft); font-size: 15px; margin: 0; }
-  .updated { color: var(--text-soft); font-size: 14px; margin-top: 14px; }
-  h2 {
-    font-size: 21px;
-    margin: 44px 0 14px;
-    color: var(--text);
-    font-weight: 600;
-  }
-  h2 .en { display:block; font-size: 14px; color: var(--text-soft); font-weight: 400; margin-top: 2px; letter-spacing:0.3px;}
-  h3 { font-size: 17px; margin: 26px 0 8px; color: var(--accent); font-weight: 600; }
-  p { margin: 12px 0; color: var(--text); }
-  .en-p { color: var(--text-soft); font-size: 15px; margin: 6px 0 18px; }
-  ul, ol { margin: 12px 0; padding-left: 22px; }
-  li { margin: 8px 0; }
-  li .en { color: var(--text-soft); font-size: 14px; }
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .box {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    padding: 18px 20px;
-    margin: 20px 0;
-  }
-  .toc { font-size: 15px; }
-  .toc a { color: var(--text-soft); display:inline-block; margin: 3px 14px 3px 0; }
-  footer { margin-top: 56px; border-top: 1px solid var(--line); padding-top: 24px; color: var(--text-soft); font-size: 14px; }
-</style>
-</head>
-<body>
-<div class="wrap">
-  <header>
-    <p class="logo">drift</p>
-    <p class="sub">支援中心 · Support</p>
-    <p class="updated">最後更新 Last updated: 2026 年 7 月 15 日 (July 15, 2026)</p>
-  </header>
-
-  <div class="box">
-    <p style="margin:0">有問題嗎？這裡整理了幾個最常被詢問的問題。找不到你要的答案的話，歡迎直接寫信給我們。</p>
-    <p class="en-p" style="margin:10px 0 0">Have a question? Here are answers to the things people ask us most. If you can't find what you need, feel free to email us directly.</p>
-  </div>
-
-  <div class="box toc">
-    <strong>常見問題 FAQ</strong><br>
-    <a href="#delete-account">如何刪除我的帳號？</a>
-    <a href="#forgot-password">忘記密碼怎麼辦？</a>
-    <a href="#report">如何檢舉不當內容？</a>
-    <a href="#location">為什麼 drift 需要定位權限？</a>
-  </div>
-
-  <h2>常見問題<span class="en">Frequently Asked Questions</span></h2>
-
-  <h3 id="delete-account">如何刪除我的帳號？<span class="en" style="display:block;font-weight:400;font-size:14px;margin-top:2px;color:var(--text-soft)">How do I delete my account?</span></h3>
-  <p>你可以隨時在應用程式內的「設定」頁面永久刪除帳號：前往底部導覽列的「你」→ 右上角齒輪圖示 → 捲動至頁面底部的「刪除帳號」。完整步驟與刪除後會發生什麼事，請見我們的<a href="account-deletion.html">刪除帳號說明頁</a>。</p>
-  <p class="en-p">You can permanently delete your account anytime from in-app Settings: the "you" tab → the gear icon top right → "刪除帳號" (Delete Account) at the bottom of the page. For the full steps and what happens after deletion, see our <a href="account-deletion.html">Account Deletion page</a>.</p>
-
-  <h3 id="forgot-password">忘記密碼怎麼辦？<span class="en" style="display:block;font-weight:400;font-size:14px;margin-top:2px;color:var(--text-soft)">I forgot my password — what do I do?</span></h3>
-  <p>drift 目前尚未提供應用程式內的自助密碼重設功能。請寄信至下方的 support 信箱，並附上你註冊時使用的 email，我們會協助你重新設定。</p>
-  <p class="en-p">drift doesn't yet offer a self-service password reset inside the app. Please email us at the support address below with the email address you registered with, and we'll help you reset it.</p>
-
-  <h3 id="report">如何檢舉不當內容？<span class="en" style="display:block;font-weight:400;font-size:14px;margin-top:2px;color:var(--text-soft)">How do I report inappropriate content?</span></h3>
-  <p>在貼文詳情頁，點選右上角的「⋯」選單 → 「檢舉這篇貼文」；在對話中，點選聊天室右上角的「⋯」選單 → 「檢舉這個使用者」。同一則內容被 3 位不同使用者檢舉後，會自動隱藏並交由我們審核。</p>
-  <p class="en-p">On a post's detail page, tap the "⋯" menu in the top right → "檢舉這篇貼文" (Report this post). In a conversation, tap the "⋯" menu in the chat header → "檢舉這個使用者" (Report this user). Once the same content is reported by 3 different users, it's automatically hidden pending our review.</p>
-
-  <h3 id="location">為什麼 drift 需要定位權限？<span class="en" style="display:block;font-weight:400;font-size:14px;margin-top:2px;color:var(--text-soft)">Why does drift need location permission?</span></h3>
-  <p>drift 是以城市為單位的社群應用程式，定位權限用來判斷你所在的城市、顯示附近的內容，以及計算你與其他內容的概略距離。<strong>我們絕不會將你的精確座標透露給其他使用者</strong>——其他人只會看到模糊化後的概略距離或城市層級資訊。你可以隨時在裝置的系統設定中關閉此權限，但部分依賴位置的功能將無法使用。詳見我們的<a href="privacy.html">隱私權政策</a>第 3 節。</p>
-  <p class="en-p">drift is a city-based social app; location permission is used to determine your city, show nearby content, and calculate approximate distances to other content. <strong>We never reveal your precise coordinates to other users</strong> — others only see an obfuscated approximate distance or city-level information. You can revoke this permission anytime in your device settings, though some location-dependent features won't work. See Section 3 of our <a href="privacy.html">Privacy Policy</a> for details.</p>
-
-  <h2 id="contact">還是有問題？<span class="en">Still Have Questions?</span></h2>
-  <div class="box">
-    <p style="margin-top:0">找不到你要的答案嗎？直接寫信給我們，我們會盡快回覆你。</p>
-    <p class="en-p">Can't find what you're looking for? Email us directly and we'll get back to you as soon as we can.</p>
-    <p style="margin-bottom:0"><strong>Email:</strong> <a href="mailto:support@drift-date.com">support@drift-date.com</a></p>
-  </div>
-
-  <p>另外可以參考：<a href="privacy.html">隱私權政策</a> · <a href="account-deletion.html">刪除帳號說明</a></p>
-  <p class="en-p">Also see: <a href="privacy.html">Privacy Policy</a> · <a href="account-deletion.html">Account Deletion</a></p>
-
-  <footer>
-    <p>© 2026 drift. 本頁同時提供中文與英文版本；如有歧義，請以能達成保護你權利之解釋為準。<br>
-    This page is provided in both Chinese and English; in case of ambiguity, the interpretation that better protects your rights shall prevail.</p>
-  </footer>
-</div>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<title>Help &amp; support · drift</title>
+<link rel="stylesheet" href="assets/reader.css">
+<script>
+const selection=new URLSearchParams(location.search).get('lang')||navigator.language
+const code=/^zh/i.test(selection)?'zh':/^ja/i.test(selection)?'ja':'en'
+document.documentElement.lang=code==='zh'?'zh-Hant':code
+document.documentElement.dataset.show=code
+</script>
+<noscript><style>details:not([open]) > :not(summary){display:block}</style></noscript>
+</head><body>
+<div class="page" data-lang="en" lang="en"><header><a href="index.html?lang=en" class="brand">drift.</a><nav aria-label="Language"><a href="?lang=en" class="lang" hreflang="en" aria-current="true">EN</a><a href="?lang=zh" class="lang" hreflang="zh-Hant">繁中</a><a href="?lang=ja" class="lang" hreflang="ja">日本語</a></nav></header><main><div class="hero"><span>DRIFT &nbsp; / &nbsp; VOL. 02</span><h1>Help &amp; support</h1>
+<p>Find your account, publish an issue or change who can read it. Choose a topic below.</p><a href="mailto:howiechen.hc@gmail.com" class="mail">howiechen.hc@gmail.com</a><small>Updated December 29, 2026</small></div><div class="spread"><article>
+<details id="forgot-password"><summary>I can’t sign in</summary>
+<p>For 2.0, use the email you registered with. Choose Forgot password? on the sign-in screen, request a code, then enter the latest email code and a new password of at least eight characters. Check spam and the spelling of your email. If you receive a link instead of a code, or use 1.x without a reset option, <a href="support.html?lang=en#contact">contact us</a>. Never send the code itself.</p></details>
+<details id="shelf"><summary>Where are my earlier posts?</summary>
+<p>Existing accounts can use the same sign-in. On first use, set up your magazine with a name and a handle. Previous posts and conversations do not appear on the 2.0 shelf. If you already created issues, check which email you used. Drafts stay on the original device or browser. Save what you need before removing the app. Re-registering cannot restore a deleted account.</p></details>
+<details id="issue"><summary>Make or edit an issue</summary>
+<p>Tap Create and take a photo or pick up to ten. The first photo becomes the cover. Select another page to edit its layout and text. Use Read proof to turn the pages, then check the audience before publishing. Topic helps readers find an issue. Series groups issues on your shelf. Both are optional.</p>
+<p>To edit or delete an issue you published, open its ••• menu. Editing can invalidate an existing public link. Save the new link if you want to share it again.</p></details>
+<details id="sharing"><summary>Who can read or share my issue?</summary>
+<p>Choose Public, Followers, Close friends or Only me. Your private shelf limits public issues to approved followers, but your profile is still discoverable. For an issue on a public shelf set to Public, open ••• → Share cover and review each page before creating a reader link.</p>
+<p>Anyone with a link can open it without signing in. Use My shelf → Settings → Reader link → Revoke link to stop new access. This does not remove copies already saved. If the link no longer works, ask the author for a current one.</p></details>
+<details id="music"><summary>Music won’t play</summary>
+<p>Search by song or artist. If results are empty, try a different spelling or check your connection. For Apple Music, open the song from the issue menu and choose playback or the Apple Music link. Check your subscription, region, media access and mute settings. A search result can exist even if playback is unavailable.</p>
+<p>Audio is optional. For files you import, you must have the right to use the sound with your photos. The exported image and public link contain no audio.</p></details>
+<details id="location"><summary>Photos, location and notifications</summary>
+<p>In 2.0, tap Nearby to look up place names. You can enter a place yourself or leave it blank. The place you choose can appear on the page. Older versions also use location for city and distance.</p>
+<p>Check drift in device settings for camera, location, photo saving and notification access. If the camera is unavailable, use the photo picker. Open Settings in drift to manage postcard reminders. Delivery of a reminder depends on the device and notification settings.</p></details>
+<details id="report"><summary>Report, mute or block</summary>
+<p>For an issue, tap ••• → Report issue. For a person, open their profile menu to report or block. Describe what happened. For an abusive message include the sender’s handle and approximate time. Muting hides posts. Blocking limits contact. Manage blocks under Settings → Blocked. In 1.x use the post or conversation menu.</p>
+<p>If you cannot sign in, <a href="support.html?lang=en#contact">contact us</a>. For child safety, see <a href="child-safety.html?lang=en">Child safety</a>. Never forward suspected abuse images. For a copyright complaint, identify your work and the issue and include a way to reach you.</p></details>
+<details id="delete-account"><summary>Delete my account</summary>
+<p>Open My shelf → Settings → Delete account. This removes the account across versions, including your new shelf. Removing the app alone won’t delete your account. <a href="account-deletion.html?lang=en">Delete your account</a></p></details>
+<section id="contact"><h2>Contact support</h2>
+<p>Email <a href="mailto:howiechen.hc@gmail.com">howiechen.hc@gmail.com</a> with your app version, phone model, what happened and when. For sign-in or deletion, use your registered email if possible. Never send passwords or codes. Hide private information before sharing a screenshot.</p></section></article></div></main>
+<footer><nav><a href="privacy.html?lang=en">Privacy policy</a><a href="account-deletion.html?lang=en">Delete your account</a><a href="child-safety.html?lang=en">Child safety</a><a href="terms.html?lang=en">Terms of use</a></nav><small>© 2026 Howard Chen</small></footer></div>
+<div class="page" data-lang="zh" lang="zh-Hant"><header><a href="index.html?lang=zh" class="brand">drift.</a><nav aria-label="語言"><a href="?lang=en" class="lang" hreflang="en">EN</a><a href="?lang=zh" class="lang" hreflang="zh-Hant" aria-current="true">繁中</a><a href="?lang=ja" class="lang" hreflang="ja">日本語</a></nav></header><main><div class="hero"><span>DRIFT &nbsp; / &nbsp; VOL. 02</span><h1>支援中心</h1>
+<p>從找回帳號、編輯期刊，到變更讀者範圍，從下方選擇遇到的問題。</p><a href="mailto:howiechen.hc@gmail.com" class="mail">howiechen.hc@gmail.com</a><small>更新於 2026 年 12 月 29 日</small></div><div class="spread"><article>
+<details id="zh-forgot-password"><summary>無法登入或忘記密碼</summary>
+<p>2.0 請使用註冊信箱。在登入頁選「忘記密碼？」，寄出驗證碼，再輸入最新一封信中的驗證碼和至少八碼的新密碼。沒收到時請檢查垃圾郵件與信箱拼字。如果信中只有連結，或使用的 1.x 沒有重設入口，請<a href="support.html?lang=zh#contact">聯絡我們</a>。請勿轉寄驗證碼。</p></details>
+<details id="zh-shelf"><summary>以前的貼文在哪裡？</summary>
+<p>既有帳號可以沿用原信箱登入。第一次使用新版時，請設定名稱與帳號，建立自己的雜誌。舊版貼文和對話不會出現在 2.0 的書架。若已發行過新版期刊，請確認使用相同信箱。草稿留在原裝置或瀏覽器，移除 App 前請先保存。已刪除的帳號無法透過重新註冊復原。</p></details>
+<details id="zh-issue"><summary>製作或修改期刊</summary>
+<p>點「創作」拍照，或從相簿選最多十張。第一張是封面，點其他頁可改版面和文字。用「試翻整期」檢查內容，發刊前確認可見範圍。「主題」供讀者在探索中尋找，「系列」讓你在書架上整理期刊，兩者皆可留空。</p>
+<p>打開自己期刊的「•••」可編輯或刪除。修改後原本的公開連結可能失效，若要繼續分享請重新建立連結。</p></details>
+<details id="zh-sharing"><summary>誰能閱讀與分享？</summary>
+<p>可以選「公開、追蹤者、摯友、僅自己」。私人書架的公開期刊只供已核准的追蹤者閱讀，個人檔案仍可被搜尋。公開帳號的公開期刊可從「••• → 分享封面」進入，請逐頁確認後再建立公開閱讀連結。</p>
+<p>持有連結者可免登入閱讀。「我的書架 → 設定 → 公開閱讀連結 → 撤銷連結」可停止新的存取，但無法移除已儲存的副本。連結失效時請向作者索取新連結。</p></details>
+<details id="zh-music"><summary>搜尋或播放音樂有問題</summary>
+<p>請用歌名或歌手搜尋，沒有結果時可換個拼法並檢查網路。從期刊選單打開歌曲，選擇播放或前往 Apple Music。請確認訂閱、地區、媒體權限與靜音設定。能搜尋到歌曲，仍可能因供應地區或權限無法播放。</p>
+<p>配樂可略過。匯入音檔時，請確認你有權將音訊搭配照片使用。匯出圖片與公開連結都不含聲音。</p></details>
+<details id="zh-location"><summary>照片、定位與通知</summary>
+<p>在 2.0 點「附近地點」可查詢地名，也可手填或留空。選定地名可能印在頁面上。舊版也會利用定位判斷城市和距離。</p>
+<p>到裝置設定中的 drift 查看相機、定位、儲存照片與通知權限。相機無法使用時可改用相簿。明信片「開封提醒」可在 drift 的設定中調整，能否收到通知取決於裝置和通知狀態。</p></details>
+<details id="zh-report"><summary>檢舉、隱藏或封鎖</summary>
+<p>在期刊點「••• → 檢舉期刊」。在作者個人頁選單中可檢舉帳號或封鎖。請描述發生的事。涉及私訊時請附對方帳號和大概時間。「隱藏對方貼文」可減少看到的內容，封鎖則限制聯絡。「設定 → 封鎖名單」可解除。舊版請從貼文或對話選單操作。</p>
+<p>若不能登入，請<a href="support.html?lang=zh#contact">聯絡我們</a>。兒少安全事件請參閱<a href="child-safety.html?lang=zh">兒少安全政策</a>，切勿轉傳疑似侵害影像。提出著作權申訴時，請指出原作、相關期刊及聯繫方式。</p></details>
+<details id="zh-delete-account"><summary>刪除帳號</summary>
+<p>前往「我的書架 → 設定 → 刪除帳號」。這會刪除所有版本共用的帳號和新書架。只移除 App 不會刪帳。詳見<a href="account-deletion.html?lang=zh">刪除帳號</a>。</p></details>
+<section id="zh-contact"><h2>聯絡我們</h2>
+<p>請寄信到 <a href="mailto:howiechen.hc@gmail.com">howiechen.hc@gmail.com</a>，附上版本、手機型號、發生時間與操作情況。登入或刪帳問題請盡量從註冊信箱寄出。不要提供密碼或驗證碼。附圖前請遮住私人資料。</p></section></article></div></main>
+<footer><nav><a href="privacy.html?lang=zh">隱私權政策</a><a href="account-deletion.html?lang=zh">刪除帳號</a><a href="child-safety.html?lang=zh">兒少安全</a><a href="terms.html?lang=zh">使用條款</a></nav><small>© 2026 Howard Chen</small></footer></div>
+<div class="page" data-lang="ja" lang="ja"><header><a href="index.html?lang=ja" class="brand">drift.</a><nav aria-label="言語"><a href="?lang=en" class="lang" hreflang="en">EN</a><a href="?lang=zh" class="lang" hreflang="zh-Hant">繁中</a><a href="?lang=ja" class="lang" hreflang="ja" aria-current="true">日本語</a></nav></header><main><div class="hero"><span>DRIFT &nbsp; / &nbsp; VOL. 02</span><h1>ヘルプ</h1>
+<p>ログイン、雑誌の発行、公開範囲など、知りたい項目を選んでください。</p><a href="mailto:howiechen.hc@gmail.com" class="mail">howiechen.hc@gmail.com</a><small>2026年12月29日 更新</small></div><div class="spread"><article>
+<details id="ja-forgot-password"><summary>ログインできない</summary>
+<p>2.0 では登録メールアドレスを使います。ログイン画面で「パスワードを忘れた方」を選び、最新の認証コードと8文字以上の新しいパスワードを入力してください。迷惑メールと宛先もご確認ください。リンクしか届かない場合や旧版に再設定の項目がない場合は<a href="support.html?lang=ja#contact">お問い合わせください</a>。コードは送らないでください。</p></details>
+<details id="ja-shelf"><summary>以前の投稿はどこ？</summary>
+<p>既存のアカウントでログインできます。初回は名前とユーザー名を設定してください。旧版の投稿と会話は 2.0 の本棚には表示されません。発行した号が見当たらなければメールアドレスをご確認ください。下書きは元の端末やブラウザに残ります。アプリを削除する前に必要なものを保存してください。再登録しても削除済みのデータは戻りません。</p></details>
+<details id="ja-issue"><summary>雑誌を作る・編集する</summary>
+<p>「作成」で撮影するか、写真を10枚まで選びます。1枚目が表紙になります。ほかのページを選ぶとレイアウトや文章を編集できます。「試し読み」で確認し、公開範囲を選んでください。「トピック」は発見に、「シリーズ」は本棚の整理に使います。どちらも任意です。</p>
+<p>自分の号の「•••」から編集や削除ができます。編集後は公開リンクが無効になることがあるため、必要に応じて作り直してください。</p></details>
+<details id="ja-sharing"><summary>公開範囲とリンク</summary>
+<p>「公開」「フォロワー」「親しい友達」「自分のみ」から選べます。本棚が非公開でもプロフィールは検索できます。公開号を読めるのは承認済みのフォロワーだけです。公開アカウントの公開号は「••• → 表紙を共有」から全ページを確認してリンクを作れます。</p>
+<p>リンクを知っていればログインなしで閲覧できます。「本棚 → 設定 → 公開リンク → 無効化」で新たなアクセスを止められます。保存済みのコピーは消えません。無効な場合は作者に最新のリンクを確認してください。</p></details>
+<details id="ja-music"><summary>音楽が再生できない</summary>
+<p>曲名やアーティスト名で検索します。結果がない場合は表記や通信状況を確認してください。号のメニューから曲を選び、再生または Apple Music のリンクを開いてください。契約、地域、メディアへのアクセス権、消音設定をご確認ください。検索できても再生できない曲があります。</p>
+<p>音楽は任意です。読み込む音源は写真と組み合わせて使用する権利があるものに限ります。書き出した画像と公開リンクには音声は含まれません。</p></details>
+<details id="ja-location"><summary>写真・位置情報・通知</summary>
+<p>2.0 の「周辺」で地名を調べられます。手入力や空欄でも発行できます。選択した地名は誌面に表示されることがあります。旧版では都市や距離の計算にも位置情報を使います。</p>
+<p>端末の設定で drift のカメラ、位置情報、写真の保存、通知の許可を確認してください。撮影できない場合は写真を選択できます。開封通知は drift の設定から変更できます。通知は端末や設定に左右されます。</p></details>
+<details id="ja-report"><summary>通報・ミュート・ブロック</summary>
+<p>号の「••• → 報告」から通報できます。相手のプロフィールメニューからアカウントの通報やブロックができます。状況を説明し、迷惑メッセージの場合は送信者名とおおよその時刻を添えてください。ミュートで投稿を非表示に、ブロックで連絡を制限できます。解除は「設定 → ブロック一覧」から行えます。旧版では投稿や会話のメニューを使います。</p>
+<p>ログインできない場合は<a href="support.html?lang=ja#contact">お問い合わせください</a>。子どもの安全については<a href="child-safety.html?lang=ja">子どもの安全</a>をご覧ください。被害が疑われる画像は転送しないでください。著作権の申し立てには、ご自身の著作物、該当の号、連絡先をお知らせください。</p></details>
+<details id="ja-delete-account"><summary>アカウント削除</summary>
+<p>「本棚 → 設定 → アカウント削除」から全バージョン共通のアカウントと本棚を削除できます。アプリの削除だけでは退会になりません。<a href="account-deletion.html?lang=ja">アカウント削除</a>をご覧ください。</p></details>
+<section id="ja-contact"><h2>お問い合わせ</h2>
+<p><a href="mailto:howiechen.hc@gmail.com">howiechen.hc@gmail.com</a> 宛てにアプリのバージョン、機種、発生時刻、状況をお知らせください。ログインや退会のご相談は可能な限り登録メールからお願いします。パスワードや認証コードは送らず、スクリーンショットの個人情報は隠してください。</p></section></article></div></main>
+<footer><nav><a href="privacy.html?lang=ja">プライバシーポリシー</a><a href="account-deletion.html?lang=ja">アカウント削除</a><a href="child-safety.html?lang=ja">子どもの安全</a><a href="terms.html?lang=ja">利用規約</a></nav><small>© 2026 Howard Chen</small></footer></div>
+<script>
+const current=document.querySelector('[data-lang="'+code+'"]')
+document.title=current.querySelector('h1').textContent+' · drift'
+function reveal(){
+ const hash=location.hash.slice(1).replace(/^(zh|ja)-/,'')
+ current.querySelectorAll('.lang').forEach(a=>{a.setAttribute("href",a.search+(hash?"#"+encodeURIComponent(hash):""))})
+ if(!hash)return
+ const dest=document.getElementById((code==='en'?'':code+'-')+hash)
+ if(!dest||!current.contains(dest))return
+ if(dest.tagName==='DETAILS')dest.open=true
+ dest.scrollIntoView()
+}
+addEventListener('hashchange',reveal)
+addEventListener('load',reveal)
+reveal()
+</script></body></html>

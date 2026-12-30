@@ -1,138 +1,65 @@
-<!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>drift — 刪除帳號 Delete Account</title>
-<style>
-  :root {
-    --bg: #0e0d0b;
-    --surface: #1a1815;
-    --text: #e8e4dc;
-    --text-soft: #a8a29a;
-    --accent: #d4956a;
-    --line: #2a2723;
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", Roboto, sans-serif;
-    line-height: 1.75;
-    font-size: 17px;
-  }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; }
-  header { margin-bottom: 40px; border-bottom: 1px solid var(--line); padding-bottom: 28px; }
-  .logo {
-    font-family: Georgia, "Times New Roman", serif;
-    font-style: italic;
-    font-size: 34px;
-    letter-spacing: 0.5px;
-    color: var(--text);
-    margin: 0 0 6px;
-  }
-  .sub { color: var(--text-soft); font-size: 15px; margin: 0; }
-  .updated { color: var(--text-soft); font-size: 14px; margin-top: 14px; }
-  h2 {
-    font-size: 21px;
-    margin: 44px 0 14px;
-    color: var(--text);
-    font-weight: 600;
-  }
-  h2 .en { display:block; font-size: 14px; color: var(--text-soft); font-weight: 400; margin-top: 2px; letter-spacing:0.3px;}
-  p { margin: 12px 0; color: var(--text); }
-  .en-p { color: var(--text-soft); font-size: 15px; margin: 6px 0 18px; }
-  ol, ul { margin: 12px 0; padding-left: 22px; }
-  li { margin: 10px 0; }
-  li .en { display: block; color: var(--text-soft); font-size: 14px; margin-top: 2px; }
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .box {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    padding: 18px 20px;
-    margin: 20px 0;
-  }
-  footer { margin-top: 56px; border-top: 1px solid var(--line); padding-top: 24px; color: var(--text-soft); font-size: 14px; }
-</style>
-</head>
-<body>
-<div class="wrap">
-  <header>
-    <p class="logo">drift</p>
-    <p class="sub">刪除你的 drift 帳號 · Delete Your drift Account</p>
-    <p class="updated">最後更新 Last updated: 2026 年 7 月 14 日 (July 14, 2026)</p>
-  </header>
-
-  <div class="box">
-    <p style="margin:0">本頁說明如何刪除你的 drift 帳號，以及刪除後會發生什麼事。</p>
-    <p class="en-p" style="margin:10px 0 0">This page explains how to delete your drift account and what happens when you do.</p>
-  </div>
-
-  <h2 id="how">在應用程式內刪除帳號<span class="en">Delete Your Account In the App</span></h2>
-  <p>你可以隨時在 drift 應用程式內永久刪除你的帳號：</p>
-  <p class="en-p">You can permanently delete your account anytime directly within the drift app:</p>
-  <ol>
-    <li>開啟 drift，前往底部導覽列的「你」（you）頁面
-      <span class="en">Open drift and go to the "you" tab in the bottom navigation</span>
-    </li>
-    <li>點選右上角的齒輪圖示，進入「設定」
-      <span class="en">Tap the gear icon in the top right to open Settings</span>
-    </li>
-    <li>捲動至頁面底部，點選「刪除帳號」
-      <span class="en">Scroll to the bottom of the page and tap "刪除帳號" (Delete Account)</span>
-    </li>
-    <li>在確認對話框中再次確認，即完成永久刪除
-      <span class="en">Confirm in the dialog that appears — your account will be permanently deleted</span>
-    </li>
-  </ol>
-
-  <h2 id="effect">刪除後會發生什麼事<span class="en">What Happens When You Delete Your Account</span></h2>
-  <p>一旦確認刪除，你的帳號會立即且永久移除，此動作<strong>無法復原</strong>。以下資料會被永久刪除：</p>
-  <p class="en-p">Once confirmed, your account is immediately and permanently removed. This action <strong>cannot be undone</strong>. The following data is permanently deleted:</p>
-  <ul>
-    <li>你的帳號與登入資訊
-      <span class="en">Your account and login credentials</span>
-    </li>
-    <li>個人檔案（顯示名稱、自介、頭貼、年齡、性別、性向等）
-      <span class="en">Your profile (display name, bio, avatar, age, gender, orientation, etc.)</span>
-    </li>
-    <li>你發布過的所有貼文與照片
-      <span class="en">All posts and photos you've shared</span>
-    </li>
-    <li>你參與過的對話與訊息紀錄
-      <span class="en">Conversations and messages you've participated in</span>
-    </li>
-    <li>你的共鳴（resonates）、封鎖清單與其他帳號相關資料
-      <span class="en">Your resonates, block list, and other account-related data</span>
-    </li>
-  </ul>
-  <div class="box">
-    <p style="margin-top:0">「Now」等限時狀態本就是暫時性內容，會在發布一小時後自動且永久刪除，與帳號刪除無關。</p>
-    <p class="en-p" style="margin-bottom:0">Ephemeral content such as "Now" statuses is already automatically and permanently deleted one hour after posting, independent of account deletion.</p>
-  </div>
-
-  <h2 id="timing">刪除時程<span class="en">Deletion Timing</span></h2>
-  <p>你的帳號與上述個人資料會在你確認刪除後<strong>立即</strong>從我們的系統中永久移除，我們不會為此保留備份副本。</p>
-  <p class="en-p">Your account and the personal data listed above are <strong>immediately</strong> and permanently removed from our systems upon confirmation. We do not retain backup copies of this data.</p>
-
-  <h2 id="cant-login">無法登入應用程式？<span class="en">Can't Log Into the App?</span></h2>
-  <p>如果你因故無法登入 drift、但仍想要求刪除帳號與相關資料，請寄信至以下信箱，並附上你註冊時使用的 email，我們會協助你完成刪除。</p>
-  <p class="en-p">If you're unable to log into drift but would still like your account and associated data deleted, please email us at the address below with the email you used to register, and we'll process your deletion request.</p>
-  <div class="box">
-    <p style="margin:0"><strong>Email:</strong> <a href="mailto:howiechen.hc@gmail.com">howiechen.hc@gmail.com</a></p>
-  </div>
-
-  <p>更多關於我們如何處理你的資料的說明，請參閱我們的 <a href="privacy.html">隱私權政策</a>。</p>
-  <p class="en-p">For more details on how we handle your data, see our <a href="privacy.html">Privacy Policy</a>.</p>
-
-  <footer>
-    <p>© 2026 drift. 本頁同時提供中文與英文版本；如有歧義，請以能達成保護你權利之解釋為準。<br>
-    This page is provided in both Chinese and English; in case of ambiguity, the interpretation that better protects your rights shall prevail.</p>
-  </footer>
-</div>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<title>Delete your account · drift</title>
+<link rel="stylesheet" href="assets/reader.css">
+<script>
+const selection=new URLSearchParams(location.search).get('lang')||navigator.language
+const code=/^zh/i.test(selection)?'zh':/^ja/i.test(selection)?'ja':'en'
+document.documentElement.lang=code==='zh'?'zh-Hant':code
+document.documentElement.dataset.show=code
+</script>
+<noscript><style>details:not([open]) > :not(summary){display:block}</style></noscript>
+</head><body>
+<div class="page" data-lang="en" lang="en"><header><a href="index.html?lang=en" class="brand">drift.</a><nav aria-label="Language"><a href="?lang=en" class="lang" hreflang="en" aria-current="true">EN</a><a href="?lang=zh" class="lang" hreflang="zh-Hant">繁中</a><a href="?lang=ja" class="lang" hreflang="ja">日本語</a></nav></header><main><div class="hero"><span>DRIFT &nbsp; / &nbsp; VOL. 02</span><h1>Delete your account</h1>
+<p>One sign-in covers all versions of drift. Deletion is permanent.</p><small>Updated December 29, 2026</small></div><div class="spread"><nav class="index" aria-label="On this page"><h2>On this page</h2><a href="#how">In the app</a><a href="#effect">What is removed</a><a href="#timing">Timing and remaining copies</a><a href="#cant-login">Without the app</a></nav><article>
+<section id="how"><h2>In the app</h2>
+<p>In 2.0, go to My shelf → Settings → Delete account. Read the warning, type DELETE in uppercase, then select Delete account. In 1.x, open your profile → Settings → Delete account and follow the confirmation prompt. Save any work you want to keep first.</p></section>
+<section id="effect"><h2>What is removed</h2>
+<p>Successful deletion removes the login, profile, shelf, owned photos, audio, issues, reader links and related records. Shared conversations can also disappear for the other participant. Signing out, deleting the app or hiding a post does not delete your account. Re-registering starts a new account.</p></section>
+<section id="timing"><h2>Timing and remaining copies</h2>
+<p>The in-app request starts when you confirm. If you see an error, contact support to check the result. Storage cleanup can take longer than sign-in removal. Others’ copies, local files, cached records and backups may persist. Limited safety, legal or ban records may remain while necessary. See <a href="privacy.html?lang=en#retention">Retention and deletion</a>.</p></section>
+<section id="cant-login"><h2>Without the app</h2>
+<p>Email <a href="mailto:howiechen.hc@gmail.com">howiechen.hc@gmail.com</a> with the subject “Delete drift account” from your registered address. Include your handle if you know it. We will verify ownership before processing and let you know if we need further information. Never send a password, identity document or sign-in code.</p></section></article></div></main>
+<footer><nav><a href="privacy.html?lang=en">Privacy policy</a><a href="support.html?lang=en">Help &amp; support</a><a href="child-safety.html?lang=en">Child safety</a><a href="terms.html?lang=en">Terms of use</a></nav><small>© 2026 Howard Chen</small></footer></div>
+<div class="page" data-lang="zh" lang="zh-Hant"><header><a href="index.html?lang=zh" class="brand">drift.</a><nav aria-label="語言"><a href="?lang=en" class="lang" hreflang="en">EN</a><a href="?lang=zh" class="lang" hreflang="zh-Hant" aria-current="true">繁中</a><a href="?lang=ja" class="lang" hreflang="ja">日本語</a></nav></header><main><div class="hero"><span>DRIFT &nbsp; / &nbsp; VOL. 02</span><h1>刪除帳號</h1>
+<p>所有版本共用一個 drift 帳號，刪除後無法復原。</p><small>更新於 2026 年 12 月 29 日</small></div><div class="spread"><nav class="index" aria-label="本頁目錄"><h2>本頁目錄</h2><a href="#zh-how">在 App 內操作</a><a href="#zh-effect">會移除哪些資料</a><a href="#zh-timing">處理時間與副本</a><a href="#zh-cant-login">無法登入或已移除 App</a></nav><article>
+<section id="zh-how"><h2>在 App 內操作</h2>
+<p>2.0 請到「我的書架 → 設定 → 刪除帳號」。閱讀警告，輸入大寫 DELETE，再按「刪除帳號」。1.x 請從個人頁進入「設定 → 刪除帳號」，依提示確認。請先保存要留下的作品。</p></section>
+<section id="zh-effect"><h2>會移除哪些資料</h2>
+<p>成功後會移除登入身分、個人檔案、書架、本人照片、音訊、期刊、公開閱讀連結及關聯紀錄。共用對話也可能從對方帳號消失。登出、移除 App 或隱藏貼文不會刪除帳號。重新註冊會建立新帳號。</p></section>
+<section id="zh-timing"><h2>處理時間與副本</h2>
+<p>App 內確認後即開始處理。若出現錯誤，請聯絡我們確認結果。檔案清理可能晚於帳號移除。別人的副本、本機檔案、快取和備份可能仍在。必要期間可能保留少量安全、法律或封禁紀錄。詳見<a href="privacy.html?lang=zh#retention">保存與刪除</a>。</p></section>
+<section id="zh-cant-login"><h2>無法登入或已移除 App</h2>
+<p>請從註冊信箱寄到 <a href="mailto:howiechen.hc@gmail.com">howiechen.hc@gmail.com</a>，主旨寫「刪除 drift 帳號」，若記得帳號名稱請一併提供。我們會先核對身分，若需要其他資料會再通知。請勿提供密碼、身分證件或驗證碼。</p></section></article></div></main>
+<footer><nav><a href="privacy.html?lang=zh">隱私權政策</a><a href="support.html?lang=zh">支援中心</a><a href="child-safety.html?lang=zh">兒少安全</a><a href="terms.html?lang=zh">使用條款</a></nav><small>© 2026 Howard Chen</small></footer></div>
+<div class="page" data-lang="ja" lang="ja"><header><a href="index.html?lang=ja" class="brand">drift.</a><nav aria-label="言語"><a href="?lang=en" class="lang" hreflang="en">EN</a><a href="?lang=zh" class="lang" hreflang="zh-Hant">繁中</a><a href="?lang=ja" class="lang" hreflang="ja" aria-current="true">日本語</a></nav></header><main><div class="hero"><span>DRIFT &nbsp; / &nbsp; VOL. 02</span><h1>アカウント削除</h1>
+<p>drift の全バージョンに適用されます。削除は取り消せません。</p><small>2026年12月29日 更新</small></div><div class="spread"><nav class="index" aria-label="目次"><h2>目次</h2><a href="#ja-how">アプリでの手順</a><a href="#ja-effect">削除される情報</a><a href="#ja-timing">処理時期と残るデータ</a><a href="#ja-cant-login">ログインできない場合</a></nav><article>
+<section id="ja-how"><h2>アプリでの手順</h2>
+<p>2.0 では「本棚 → 設定 → アカウント削除」で警告を読み、大文字で DELETE と入力し、「アカウント削除」を選択します。1.x はプロフィールから設定を開き、削除を選んで確認してください。残したい作品は先に保存してください。</p></section>
+<section id="ja-effect"><h2>削除される情報</h2>
+<p>完了するとログイン情報、プロフィール、本棚、本人の写真、音声、号、公開リンク、関連記録が削除されます。会話は相手側からも消えることがあります。ログアウト、アプリの削除、投稿の非表示では退会になりません。再登録すると新規アカウントになります。</p></section>
+<section id="ja-timing"><h2>処理時期と残るデータ</h2>
+<p>アプリでの確認後に処理を開始します。エラーが出たら結果をお問い合わせください。ファイルの整理はログイン情報の削除より時間がかかる場合があります。第三者のコピー、端末のファイル、キャッシュ、バックアップや安全対策、法的義務、利用停止に必要な記録が残る場合があります。<a href="privacy.html?lang=ja#retention">保存と削除</a>をご覧ください。</p></section>
+<section id="ja-cant-login"><h2>ログインできない場合</h2>
+<p>登録メールから <a href="mailto:howiechen.hc@gmail.com">howiechen.hc@gmail.com</a> 宛てに「drift アカウント削除」と書き、分かればユーザー名を添えてください。確認後に手続きを進め、追加情報が必要ならご連絡します。パスワード、身分証、認証コードは送らないでください。</p></section></article></div></main>
+<footer><nav><a href="privacy.html?lang=ja">プライバシーポリシー</a><a href="support.html?lang=ja">ヘルプ</a><a href="child-safety.html?lang=ja">子どもの安全</a><a href="terms.html?lang=ja">利用規約</a></nav><small>© 2026 Howard Chen</small></footer></div>
+<script>
+const current=document.querySelector('[data-lang="'+code+'"]')
+document.title=current.querySelector('h1').textContent+' · drift'
+function reveal(){
+ const hash=location.hash.slice(1).replace(/^(zh|ja)-/,'')
+ current.querySelectorAll('.lang').forEach(a=>{a.setAttribute("href",a.search+(hash?"#"+encodeURIComponent(hash):""))})
+ if(!hash)return
+ const dest=document.getElementById((code==='en'?'':code+'-')+hash)
+ if(!dest||!current.contains(dest))return
+ if(dest.tagName==='DETAILS')dest.open=true
+ dest.scrollIntoView()
+}
+addEventListener('hashchange',reveal)
+addEventListener('load',reveal)
+reveal()
+</script></body></html>
